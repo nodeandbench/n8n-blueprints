@@ -1,0 +1,16 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+*secret*
+*credentials*
+*.pem
+*.key
+
+# Runtime data & Python bytecode
+*.sqlite
+*.db
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
