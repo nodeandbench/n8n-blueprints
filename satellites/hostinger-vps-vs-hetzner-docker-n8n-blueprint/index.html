@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hostinger VPS vs Hetzner Docker n8n Benchmark: Runnable Blueprint and Preflight Script | Node &amp; Bench Lab</title>
+<meta name="description" content="A runnable workflow and a standard-library check script for Hostinger VPS vs Hetzner Docker n8n Benchmark.">
+<link rel="canonical" href="https://lab.nodeandbench.com/hostinger-vps-vs-hetzner-docker-n8n-blueprint/">
+<meta property="og:title" content="Hostinger VPS vs Hetzner Docker n8n Benchmark: Runnable Blueprint and Preflight Script"><meta property="og:type" content="article"><meta property="og:url" content="https://lab.nodeandbench.com/hostinger-vps-vs-hetzner-docker-n8n-blueprint/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Hostinger VPS vs Hetzner Docker n8n Benchmark: Runnable Blueprint and Preflight Script", "headline": "Hostinger VPS vs Hetzner Docker n8n Benchmark: Runnable Blueprint and Preflight Script", "description": "A runnable workflow and a standard-library check script for Hostinger VPS vs Hetzner Docker n8n Benchmark.", "url": "https://lab.nodeandbench.com/hostinger-vps-vs-hetzner-docker-n8n-blueprint/", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "Node & Bench Lab", "url": "https://lab.nodeandbench.com/"}, "publisher": {"@type": "Organization", "name": "Node & Bench", "url": "https://nodeandbench.com/"}, "mainEntityOfPage": "https://lab.nodeandbench.com/hostinger-vps-vs-hetzner-docker-n8n-blueprint/", "isBasedOn": "https://nodeandbench.com/hetzner-cloud-n8n-vps-review/", "programmingLanguage": "Python", "codeRepository": "https://github.com/nodeandbench/n8n-blueprints/tree/main/satellites/hostinger-vps-vs-hetzner-docker-n8n-blueprint"}</script>
+<style>
+:root{color-scheme:light dark;--bg:#F4F6F9;--card:#FFFFFF;--well:#E8EDF3;--bd:#CFD7E2;--ink:#11161D;--mut:#434E5E;--acc:#AE3212;--acc-ink:#FFFFFF;--teal:#115E57}
+@media (prefers-color-scheme:dark){:root{--bg:#111317;--card:#181C22;--well:#0B0D11;--bd:#2A313C;--ink:#EEF2F6;--mut:#AAB4C2;--acc:#F27D5C;--acc-ink:#111317;--teal:#54D2C7}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "IBM Plex Sans",-apple-system,BlinkMacSystemFont,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:72ch;margin:0 auto;padding:28px 20px 72px}h1{font:700 2rem/1.15 "Bricolage Grotesque",-apple-system,sans-serif;letter-spacing:-.02em;margin:.4em 0 .3em;text-wrap:balance}
+h2{font:700 1.3rem/1.25 "Bricolage Grotesque",-apple-system,sans-serif;margin:1.8em 0 .5em}a{color:var(--acc);text-underline-offset:3px}
+.crumbs{font-size:.875rem;color:var(--mut)}.lede{color:var(--mut);font-size:1.1rem}
+.ftc{border:1px solid var(--bd);background:var(--well);border-radius:12px;padding:12px 14px;font-size:.9rem;margin:18px 0}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:18px;margin:16px 0}
+label{display:block;font-size:.85rem;font-weight:600;margin:10px 0 4px}input,select{width:100%;padding:9px 11px;border:1px solid var(--bd);border-radius:8px;background:var(--well);color:var(--ink);font:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 18px;border-radius:8px;border:1px solid var(--acc);background:var(--acc);color:var(--acc-ink);font:600 .95rem inherit;text-decoration:none;cursor:pointer}
+.btn.alt{background:var(--card);color:var(--ink);border-color:var(--bd)}table{width:100%;border-collapse:collapse;font-size:.95rem}th,td{padding:9px 10px;border-bottom:1px solid var(--bd);text-align:left;vertical-align:top}
+pre{background:var(--well);border:1px solid var(--bd);border-radius:8px;padding:14px;overflow:auto;font:.85rem/1.55 "JetBrains Mono",ui-monospace,Menlo,monospace}
+.out{font:600 1.05rem "JetBrains Mono",ui-monospace,monospace;color:var(--teal)}.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media (max-width:560px){.row{grid-template-columns:1fr}}
+footer{margin-top:40px;font-size:.85rem;color:var(--mut)}:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+</style></head><body><main>
+<p class="crumbs"><a href="https://lab.nodeandbench.com/">Node &amp; Bench Lab</a> / Self-Hosted n8n</p>
+<h1>Hostinger VPS vs Hetzner Docker n8n Benchmark: Runnable Blueprint and Preflight Script</h1>
+<p class="lede">A runnable workflow and a standard-library check script for Hostinger VPS vs Hetzner Docker n8n Benchmark.</p>
+<aside class="ftc" role="note"><strong>Disclosure:</strong> Links marked sponsored may earn Node &amp; Bench a commission at no extra cost to you. Every figure on this page comes from the inputs you enter or from the commands you run yourself.</aside>
+<p>A small, runnable starting point for Hostinger VPS vs Hetzner Docker n8n Benchmark: a workflow file you can import and a standard-library script that checks its structure before you deploy.</p>
+<h2>Files</h2>
+<div class="card"><table><tbody>
+<tr><th scope="row">verify_hostinger_vps_vs.py</th><td>Validates node names and connections. Run <code>python3 verify_hostinger_vps_vs.py --dry-run</code> first.</td></tr>
+<tr><th scope="row">hostinger_vps_vs_workflow.json</th><td>Webhook, a Python code node, and a response node, wired in order.</td></tr>
+<tr><th scope="row">README.md</th><td>Import and test steps.</td></tr></tbody></table></div>
+<p>Source folder on GitHub: <a href="https://github.com/nodeandbench/n8n-blueprints/tree/main/satellites/hostinger-vps-vs-hetzner-docker-n8n-blueprint" rel="noopener">https://github.com/nodeandbench/n8n-blueprints/tree/main/satellites/hostinger-vps-vs-hetzner-docker-n8n-blueprint</a></p>
+<h2>Verify the script</h2><pre>#!/usr/bin/env python3
+&quot;&quot;&quot;Configuration invariant check for: Hostinger VPS vs Hetzner Docker n8n Benchmark.
+
+Standard library only (Python 3.11+). Validates the bundled workflow file; --dry-run only prints the plan.
+&quot;&quot;&quot;
+from __future__ import annotations
+
+import argparse
+import json
+from pathlib import Path
+
+WORKFLOW = Path(__file__).with_name(&quot;hostinger_vps_vs_workflow.json&quot;)
+
+
+def validate(path: Path) -&gt; list[str]:
+    problems: list[str] = []
+    data = json.loads(path.read_text(encoding=&quot;utf-8&quot;))
+    nodes = data.get(&quot;nodes&quot;, [])
+    names = {n.get(&quot;name&quot;) for n in nodes}
+    if not nodes:
+        problems.append(&quot;workflow has no nodes&quot;)
+    for src, wiring in data.get(&quot;connections&quot;, {}).items():
+        if src not in names:
+            problems.append(f&quot;connection from unknown node {src}&quot;)
+        for branch in wiring.get(&quot;main&quot;, []):
+            for link in branch:
+                if link.get(&quot;node&quot;) not in names:
+                    problems.append(f&quot;connection to unknown node {link.get(&#x27;node&#x27;)}&quot;)
+    return problems
+
+
+def main() -&gt; int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(&quot;--dry-run&quot;, action=&quot;store_true&quot;)
+    args = parser.parse_args()
+    if args.dry_run:
+        print(f&quot;Plan: validate nodes and connections in {WORKFLOW.name}&quot;)
+        return 0
+    problems = validate(WORKFLOW)
+    for p in problems:
+        print(&quot;FAIL&quot;, p)
+    if not problems:
+        print(&quot;PASS workflow structure&quot;)
+    return 1 if problems else 0
+
+
+if __name__ == &quot;__main__&quot;:
+    raise SystemExit(main())
+</pre>
+<p class="crumbs">Verify current monthly VPS plans and test cold webhook response latency.</p>
+<p><a class="btn" href="https://nodeandbench.com/go/hostinger-n8n/?from=sat_kw-034-bp" rel="sponsored nofollow noopener" target="_blank">Check the recommended tool</a> <a class="btn alt" href="https://nodeandbench.com/hetzner-cloud-n8n-vps-review/">Read the full guide</a></p>
+<form id="lead" class="card" novalidate>
+<h2 style="margin-top:0">Get the Friday Bench dispatch</h2>
+<p style="margin:0 0 8px;color:var(--mut)">One runnable workflow and one bench note each Friday. No spam, unsubscribe any time.</p>
+<label for="em">Email address</label><input id="em" name="email" type="email" autocomplete="email" required>
+<input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+<p style="margin:12px 0 0"><button class="btn" type="submit">Subscribe</button> <a class="btn alt" href="https://nodeandbench.com/newsletter/">Open the signup page</a></p>
+<p id="lead-status" role="status" aria-live="polite" style="margin:10px 0 0;color:var(--mut)"></p></form>
+<script>
+(function(){var f=document.getElementById('lead');if(!f)return;var s=document.getElementById('lead-status');
+f.addEventListener('submit',function(e){e.preventDefault();var em=f.elements.email.value.trim();if(!em){s.textContent='Enter an email address.';return;}
+s.textContent='Saving...';fetch('https://nodeandbench.com/wp-json/nb-ops/v1/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:em,website:f.elements.website.value,source:'sat_kw-034-bp',pathname:location.pathname})})
+.then(function(r){return r.json();}).then(function(d){s.textContent=d&&d.subscribed?'Subscribed. Check your inbox on Friday.':((d&&d.error)||'Could not subscribe, try the signup page.');})
+.catch(function(){s.textContent='Network blocked the request. Use the signup page link above.';});});})();
+</script>
+<footer>Part of the <a href="https://nodeandbench.com/">Node &amp; Bench</a> bench notes. Deep dive: <a href="https://nodeandbench.com/hetzner-cloud-n8n-vps-review/">https://nodeandbench.com/hetzner-cloud-n8n-vps-review/</a></footer>
+</main></body></html>
